@@ -1,0 +1,80 @@
+{
+  "name": "strategy-marketplace",
+  "owner": {
+    "name": "tzockoll-creator"
+  },
+  "metadata": {
+    "description": "A curated marketplace of Strategy Cloud (MicroStrategy) plugins for Claude Code — analytics, dashboards, DAX, and enterprise orchestration.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "strategy-analyst",
+      "source": {
+        "source": "github",
+        "repo": "tzockoll-creator/Strategy-Analyst-Skill"
+      },
+      "description": "Automates business intelligence analysis across Strategy Cloud dashboards — detects anomalies, enriches with web research, and delivers prioritized tasks in Asana.",
+      "version": "1.0.0",
+      "author": {
+        "name": "tzockoll-creator"
+      },
+      "repository": "https://github.com/tzockoll-creator/Strategy-Analyst-Skill",
+      "license": "MIT",
+      "category": "analytics",
+      "tags": ["strategy-cloud", "microstrategy", "anomaly-detection", "business-intelligence", "asana"],
+      "strict": false
+    },
+    {
+      "name": "strategy-dashboard-builder",
+      "source": {
+        "source": "github",
+        "repo": "tzockoll-creator/Strategy-Dashboard-Creator-Power-User-"
+      },
+      "description": "Builds dashboards in Strategy Cloud using natural language — creates KPI widgets, charts, maps, and tables via the browser UI.",
+      "version": "1.0.0",
+      "author": {
+        "name": "tzockoll-creator"
+      },
+      "repository": "https://github.com/tzockoll-creator/Strategy-Dashboard-Creator-Power-User-",
+      "license": "MIT",
+      "category": "dashboards",
+      "tags": ["strategy-cloud", "microstrategy", "dashboards", "visualizations", "natural-language"],
+      "strict": false
+    },
+    {
+      "name": "dax-expert",
+      "source": {
+        "source": "github",
+        "repo": "tzockoll-creator/DAX-Expert-Claude-Skill"
+      },
+      "description": "Expert DAX formula writing and Power Pivot data modeling — time intelligence, sales analytics, budget variance, and advanced patterns.",
+      "version": "1.0.0",
+      "author": {
+        "name": "tzockoll-creator"
+      },
+      "repository": "https://github.com/tzockoll-creator/DAX-Expert-Claude-Skill",
+      "license": "MIT",
+      "category": "analytics",
+      "tags": ["dax", "power-pivot", "excel", "data-modeling", "time-intelligence"],
+      "strict": false
+    },
+    {
+      "name": "strategy-command-center",
+      "source": {
+        "source": "github",
+        "repo": "tzockoll-creator/Strategy-Command-Center-Claude-Plugin"
+      },
+      "description": "Orchestrates BI analysis across Strategy Cloud and routes actionable insights to 7 enterprise apps — HubSpot, Jira, Confluence, Asana, Slack, Canva, and Figma.",
+      "version": "1.0.0",
+      "author": {
+        "name": "tzockoll-creator"
+      },
+      "repository": "https://github.com/tzockoll-creator/Strategy-Command-Center-Claude-Plugin",
+      "license": "MIT",
+      "category": "orchestration",
+      "tags": ["strategy-cloud", "microstrategy", "enterprise", "orchestration", "hubspot", "jira", "asana", "slack"],
+      "strict": false
+    }
+  ]
+}
